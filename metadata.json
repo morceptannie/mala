@@ -1,0 +1,6 @@
+{
+  "name": "Mala Group Gourmet Dining",
+  "description": "Official portal for Mala Gourmet Dining Group (馬辣頂級餐飲集團) featuring premium hotpot, Yakiniku, imperial dining brands, reservations, story, and news.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
